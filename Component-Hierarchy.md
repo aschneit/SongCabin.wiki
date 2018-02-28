@@ -17,10 +17,10 @@ use Artist and Album components
 
 # Artist Show Page 
 * Artist Container 
- * Artist Photo
- * Artist Albums 
- * Artist Album Tracks
-*Song Player
+  * Artist Photo
+  * Artist Albums 
+  * Artist Album Tracks
+* Song Player
 
 # Track Upload 
 * Track Upload Form
