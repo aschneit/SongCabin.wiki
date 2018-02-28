@@ -4,13 +4,9 @@ App
 * Nav Bar 
 * Main Page
 
-# Session
+# Session / Sign Up
 Session Form Container 
-* Session Form 
-
-# Sign Up
-Sign Up Form Container 
-* Sign Up Form
+* Session Form / Sign Up Form
 
 # Search Index 
 use Artist and Album components
@@ -24,4 +20,6 @@ use Artist and Album components
 
 # Track Upload 
 * Track Upload Form
+
+
 
