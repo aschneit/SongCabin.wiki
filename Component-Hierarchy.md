@@ -3,7 +3,8 @@ App
 * Search Bar 
    * Search result list items 
 * Nav Bar 
-   * Session status buttons 
+   * Log In
+   * Sign In
 * Main Page
 
 # Session / Sign Up
