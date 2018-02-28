@@ -1,7 +1,9 @@
 # General
 App
 * Search Bar 
+   * Search result list items 
 * Nav Bar 
+   * Session status buttons 
 * Main Page
 
 # Session / Sign Up
