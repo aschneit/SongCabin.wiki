@@ -33,7 +33,7 @@
 * (PATCH /api/albums/:id --edit album)
 * (DELETE /api/albums/:id --delete album)
 
-##tracks 
+## tracks 
 
 * GET /api/tracks/:id  --get a single track
 * POST /api/tracks/ --create a track
