@@ -62,7 +62,16 @@ artist_id references users
 |created_at | datetime | not null |
 |updated_at | datetime | not null | 
 
+# followings 
 
+| Column Name | Data Type | Details |
+|-------------|-----------|---------|
+|follower_id | integer | not null, indexed |
+|followed_id | integer | not null, indexed | 
+|created_at | datetime | not null |
+|updated_at | datetime | not null | 
+
+follower_id and followed_id reference users 
 
 
 ***
