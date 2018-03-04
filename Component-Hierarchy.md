@@ -1,28 +1,40 @@
 # General
 App
-* Search Bar 
-   * Search result list items 
 * Nav Bar 
-   * Log In
-   * Sign In
+  * Search Bar 
+  * Log In
+  * Sign In
 * Main Page
 
-# Session / Sign Up
-Session Form Container 
-* Session Form / Sign Up Form
+# Sign Up
+SignUpForm Container 
+* Session Form
+
+# Log In
+LogInForm Container 
+* Session Form
 
 # Search Index 
-use Artist and Album components
+* SearchIndexContainer
+  * SearchIndex 
+     * SearchIndexItem
 
-# Artist Show Page 
-* Artist Container 
-  * Artist Photo
-  * Artist Albums 
-  * Artist Album Tracks
-* Song Player
+# Artist / Album Show Page 
+* ArtistShowContainer 
+  * ArtistImage 
 
-# Track Upload 
-* Track Upload Form
+* AlbumShowContainer
+  * SongPlayer
+  * TrackList
+  * AlbumCoverImage
+
+* DiscogContainer 
+  * Discog 
+    * DiscogItem
+
+# Album Edit Page 
+
+# Artist Edit Page
 
 
 
