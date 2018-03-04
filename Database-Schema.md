@@ -41,23 +41,20 @@
 |created_at | datetime | not null |
 |updated_at | datetime | not null | 
 
-tracks:
+# tags
 
-:id,
-:title,
-:length,
-:file,
-:album_id
+| Column Name | Data Type | Details |
+|-------------|-----------|---------|
+|id| integer | not null, primary key|
+|name| string | not null |
 
-tags:
 
-:id,
-:name 
+# taggings
 
-taggings:
-
-:album_id, 
-:tags_id 
+| Column Name | Data Type | Details |
+|-------------|-----------|---------|
+|album_id | integer | not null, indexed |
+|tag_id | integer | not null, indexed | 
 
 
 
