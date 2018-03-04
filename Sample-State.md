@@ -3,26 +3,22 @@
     users: {
       1: {
         id: 1,
-        username: "randy"
+        username: "randy",
+        email: "randy@randy.com",
+        is_artist?: true,
+        band_name: "ThunderTurtle",
+        band_description: "We rock in so many ways",
+        band_image_url: "www.turtleimages.jpg",
+        band_location: "Boise, Idaho",
+        band_website: "www.thunderturtle.com"
       },
       2: {
         id: 2,
-        username: "dave"
+        username: "dave",
+        email: "dave@dave.com",
+        is_artist? false
       },
     },
-    artists: {
-      11: {
-        id: 11,
-        band_name: "death turtle",
-        description: "This is the band death turtle",
-        img_url: "http://band1.image.jpg"
-      }
-      23: {
-        id: 23,
-        band_name: "rock turtle",
-        description: "Rocking like a turtle rocks",
-        img_url: "http://band2.image.jpg"
-      },
     albums: {
       7: {
         id: 7,
@@ -54,6 +50,12 @@
         file: "http://tracks.hard_shelled.mp3"
         album_id: 17
       },
+    },
+    tags: {
+      1: { 
+        id: 1,
+        name: "hard rock"
+      }
     }
   },
   ui: {
