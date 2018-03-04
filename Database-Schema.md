@@ -11,29 +11,35 @@
 | band_name | string | |
 | band_description | text | |
 | band_image_url | string | |
+| band_location | string | |
+| band_website | string | |
 |created_at | datetime | not null |
 |updated_at | datetime | not null | 
 
 
+# albums 
 
+| Column Name | Data Type | Details |
+|-------------|-----------|---------|
+|id| integer | not null, primary key|
+|title| string | not null | 
+| description | text | |
+| image_url | string |  |
+| user_id | integer | not null, indexed |
+|created_at | datetime | not null |
+|updated_at | datetime | not null | 
 
+# tracks
 
-
-artists:
-
-:id, 
-:band_name,
-:description,
-:image_url,
-:user_id 
-
-albums:
-
-:id,
-:title,
-:description,
-:image_url,
-:artist_id 
+| Column Name | Data Type | Details |
+|-------------|-----------|---------|
+|id| integer | not null, primary key|
+|title| string | not null | 
+| length | string | not null |
+| sound_file | string | not null |
+| album_id | integer | not null, indexed |
+|created_at | datetime | not null |
+|updated_at | datetime | not null | 
 
 tracks:
 
