@@ -25,9 +25,11 @@
 |title| string | not null | 
 | description | text | |
 | image_url | string |  |
-| user_id | integer | not null, indexed |
+| artist_id | integer | not null, indexed |
 |created_at | datetime | not null |
 |updated_at | datetime | not null | 
+
+artist_id references users
 
 # tracks
 
