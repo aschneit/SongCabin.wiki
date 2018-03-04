@@ -47,6 +47,8 @@
 |-------------|-----------|---------|
 |id| integer | not null, primary key|
 |name| string | not null |
+|created_at | datetime | not null |
+|updated_at | datetime | not null | 
 
 
 # taggings
@@ -55,6 +57,8 @@
 |-------------|-----------|---------|
 |album_id | integer | not null, indexed |
 |tag_id | integer | not null, indexed | 
+|created_at | datetime | not null |
+|updated_at | datetime | not null | 
 
 
 
