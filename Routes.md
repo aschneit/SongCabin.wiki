@@ -14,16 +14,13 @@
 
 ## users
 * POST /api/users --sign up
+* GET /api/users/ --get all users (artists) or filtered list
+* GET /api/users/:id --return one user's (artist's) info
+* PATCH /api/users/:id --edit user's (artist's) info
 
 ## session
 * POST /api/session --log in
 * DELETE /api/session --logout
-
-## artists
-* GET /api/artists/ --get all artists or filtered list
-* GET /api/artists/:id --return one artist's info
-* POST /api/artists/ --create an artist page 
-* PATCH /api/artists/:id --edit artist's page
 
 ## albums 
 
