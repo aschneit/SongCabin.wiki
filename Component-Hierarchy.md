@@ -33,8 +33,11 @@ LogInForm Container
     * DiscogItem
 
 # Album Edit Page 
+* AlbumFormContainer
+  * AlbumForm
+    * TrackUploadForm
 
 # Artist Edit Page
-
-
+* ArtistFormContainer
+  * ArtistForm
 
