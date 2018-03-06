@@ -3,21 +3,13 @@
     users: {
       1: {
         id: 1,
-        username: "randy",
-        email: "randy@randy.com",
-        is_artist?: true,
         band_name: "ThunderTurtle",
+        email: "randy@randy.com",
         band_description: "We rock in so many ways",
-        band_image_url: "www.turtleimages.jpg",
         band_location: "Boise, Idaho",
-        band_website: "www.thunderturtle.com"
-      },
-      2: {
-        id: 2,
-        username: "dave",
-        email: "dave@dave.com",
-        is_artist? false
-      },
+        band_website: "www.thunderturtle.com",
+        albums = [5, 6, 7]
+      }
     },
     albums: {
       7: {
@@ -25,6 +17,7 @@
         title: "another turtle album",
         description: "we did it again",
         img_url: "http://album1.image.jpg",
+        tracks = [6, 7, 10]
         artist_id: 23
       }
       3: {
@@ -32,6 +25,7 @@
         title: "this is this",
         description: "so good",
         img_url: "http://album3.image.jpg",
+        tracks = [5, 8, 19]
         artist_id: 11
       },
     },
@@ -66,7 +60,6 @@
     trackUpload: ["Track title cannot be blank"],
   },
   session: {
-    id: 57,
-    username: "randy"
+    id: 57
   }
 }
