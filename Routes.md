@@ -3,9 +3,9 @@
 * /login
 * /signup
 * /search (query string)
-* /artists/:artistId
+* /artists/:artistId/albums/:albumId
 * /artists/:artistId/edit_profile
-* /albums/:albumId
+* /albums/new
 * /albums/:albumId/edit
 * /albums/:albumId/upload_track
 
@@ -31,9 +31,7 @@
 * PATCH /api/albums/:id --edit album
 
 
-## tracks 
 
-* POST /api/tracks/ --create a track
 
 
 
