@@ -34,6 +34,7 @@ artist_id references users
 |id| integer | not null, primary key|
 |title| string | not null | 
 | album_id | integer | not null, indexed |
+| order | integer | not null |
 |created_at | datetime | not null |
 |updated_at | datetime | not null | 
 
